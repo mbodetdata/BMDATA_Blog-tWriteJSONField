@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="_BjbgMNZ2EfC5MqNr9RZ5Qw" label="JSON" description="" language="java" technicalLabel="JSON" local="true" author="_BjbgMdZ2EfC5MqNr9RZ5Qw" productVersion="Talaxie Open Studio for Data Integration-202510" itemsRelationVersion="1.3" bigData="false">
+    <componentsSettings xmi:id="_nQox8NauEfCqCr9Oi8ZFrw" name="DI|tHashInput" family="Technical"/>
+    <componentsSettings xmi:id="_nQox8dauEfCqCr9Oi8ZFrw" name="DI|tHashOutput" family="Technical"/>
+    <migrationTask xmi:id="_BjlRMNZ2EfC5MqNr9RZ5Qw" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="_BjbgMdZ2EfC5MqNr9RZ5Qw" login="m.bodet@bmdata.fr" password="D41D8CD98F00B204E9800998ECF8427E"/>
+</xmi:XMI>
